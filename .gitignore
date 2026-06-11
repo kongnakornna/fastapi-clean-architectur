@@ -1,0 +1,64 @@
+# Arquivos e diretórios do Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.db
+*.sqlite3
+*.log
+
+# Arquivos de configuração do Poetry
+.poetry/
+# poetry.lock
+# pyproject.toml
+
+# Arquivos e diretórios de ambiente virtual
+venv/
+env/
+env.bak/
+venv.bak/
+
+# Arquivos gerados por IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arquivos de configuração do Docker
+
+
+
+# Arquivos de teste
+*.cover
+*.coverage
+*.hypothesis/
+nosetests.xml
+coverage.xml
+*.coveragerc
+
+# Arquivos de build
+build/
+dist/
+*.egg-info/
+
+# Arquivos do Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Arquivos de cache
+.cache/
+*.tmp
+
+# Arquivos e diretórios temporários
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Diretórios específicos de sistemas operacionais
+.DS_Store
+Thumbs.db
+
+# Arquivos gerados pelo Poetry
+.poetry/
